@@ -76,7 +76,7 @@
     <div class="grid">
       <div class="card"><b>短剑 ×7 材质</b><p>木/石/铜/铁/金/钻石/下狱合金，以流云材质包的短剑造型为底改：下缘压暗描边、刀尖提亮、8 帧快扫流光。</p></div>
       <div class="card"><b>低火 fire_0/1</b><p>32 帧锯齿火苗，只占贴图底部约 5 像素，烧着也能看清脚下。</p></div>
-      <div class="card"><b>十字准星 + 中心点</b><p>四臂呼吸式扩散（间隙 2→3→4→3），中心 1px 点固定不动。</p></div>
+      <div class="card"><b>静态准星</b><p>几何与原版一致（15×15、1px 粗、四臂各 4px），改成偏冷白，不做动画所以不抖。</p></div>
       <div class="card"><b>蓝色鱼线 #009CFF</b><p>覆盖 rendertype_lines.fsh，钓鱼线与方块选中框同色，与高对比度边框一致。</p></div>
       <div class="card"><b>金苹果重绘</b><p>球面朗伯光照 + 7 级金色渐变 + 4 帧高光游走，不沿用原版笔触。</p></div>
       <div class="card"><b>长矛 ×7 材质</b><p>1.21.11 新增长矛，物品栏 16×16 与手持 32×32 各一套，细杆 + 叶形枪头。</p></div>
@@ -94,9 +94,9 @@
       <tr><td>轻击</td><td><code>attack/weak1-4</code></td><td>0.11s</td><td>170~200Hz 短促点击</td></tr>
       <tr><td>横扫</td><td><code>attack/sweep1-7</code></td><td>0.25s</td><td>噪声扫频 220Hz→2.8k→回落</td></tr>
       <tr><td>击退</td><td><code>attack/knockback1-4</code></td><td>0.27s</td><td>80~100Hz 次低音</td></tr>
-      <tr><td>受伤</td><td><code>damage/hit1-3</code></td><td>0.22s</td><td>锯齿声源 + 三个共振峰做闷哼</td></tr>
+      <tr><td>受伤</td><td><code>damage/hit1-3</code></td><td>0.43/0.50/0.60s</td><td>4kHz 亮音头 + 18ms 二次击 + 短闷哼，尾巴 55ms 收干净</td></tr>
       <tr><td>落地</td><td><code>damage/fall*</code></td><td>0.17/0.34s</td><td>软闷响 / 58Hz 低频冲击</td></tr>
-      <tr><td>进食 · 打嗝</td><td><code>random/eat1-3</code>, <code>burp</code></td><td>0.19/0.37s</td><td>四段脆裂咀嚼 / 下滑气泡音</td></tr>
+      <tr><td>进食 · 打嗝</td><td><code>random/eat1-3</code>, <code>burp</code></td><td>0.32/0.45s</td><td>9 记不规则脆裂 + 每三下一记重咬 / 颤动下滑气泡 + 收尾小嗝</td></tr>
       <tr><td>弓 · 弩</td><td><code>random/bow</code>, <code>crossbow/shoot1-3</code></td><td>0.30/0.32s</td><td>拨弦衰减 + 破空 / 机括咔哒</td></tr>
       <tr><td>不死图腾</td><td><code>item/totem/use_totem</code></td><td>3.40s</td><td>五音合唱上行 392→1046Hz + 空气涌起</td></tr>
       <tr><td>盾牌格挡</td><td><code>item/shield/block1-5</code></td><td>0.32s</td><td>木闷响 + 1840/2760/3290Hz 三道金属滑鸣</td></tr>
@@ -114,7 +114,7 @@
   <section>
     <h2>截图</h2>
     <figure><img src="img/sword.png" alt="短剑"><figcaption>短剑 7 材质：第一行为成品首帧，第二行为流光扫过的帧</figcaption></figure>
-    <figure><img src="img/crosshair.png" alt="准星"><figcaption>准星四帧呼吸，以及攻击指示器的底槽 / 蓝色进度 / 充满括号</figcaption></figure>
+    <figure><img src="img/crosshair.png" alt="准星"><figcaption>静态准星（几何同原版），以及攻击指示器的底槽 / 蓝色进度 / 充满括号</figcaption></figure>
     <figure><img src="img/style.png" alt="观感对比"><figcaption>物品与方块：原版 / 本包 / 参考包 三栏对照</figcaption></figure>
     <figure><img src="img/sound.png" alt="音效波形"><figcaption>67 个音效的波形分布</figcaption></figure>
   </section>
@@ -149,7 +149,7 @@
       <tr><td>短剑</td><td>原版长款</td><td>短剑，15 帧慢扫</td><td>短剑，8 帧快扫 + 铜剑</td></tr>
       <tr><td>重锤</td><td>原版</td><td>未改</td><td>重上色：迎光面提亮 + 硬描边 + 三处金饰</td></tr>
       <tr><td>火焰</td><td>高火</td><td>已改</td><td>32 帧锯齿低火</td></tr>
-      <tr><td>准星</td><td>静态十字</td><td>未改</td><td>十字 + 中心点，4 帧呼吸，蓝攻击指示器</td></tr>
+      <tr><td>准星</td><td>静态十字</td><td>未改</td><td>静态十字（同原版几何），蓝攻击指示器</td></tr>
       <tr><td>金苹果</td><td>原版</td><td>已改</td><td>重绘，球面光照 + 4 帧高光</td></tr>
       <tr><td>长矛（1.21.11 新增）</td><td>原版</td><td>无此物品</td><td>7 材质 ×2 张</td></tr>
       <tr><td>血条心</td><td>普通心</td><td>未改</td><td>极限心 22 张</td></tr>
@@ -164,7 +164,15 @@
     <table>
       <tr><th>版本</th><th>内容</th></tr>
       <tr>
-        <td><b>v1.0.1</b><br><span class="meta">2026-12-13</span></td>
+        <td><b>v1.0.3</b><br><span class="meta">2026-12-13</span></td>
+      <td>第二批音效：原先留用原版的十类全部重做——不死图腾、盾牌格挡、爆炸、玻璃碎裂、箭矢命中、经验球、升级、钻石护甲、下界合金护甲、火焰环境音，音效从 37 个扩到 67 个；火焰做成 1.82s 无缝循环。</td>
+    </tr>
+    <tr>
+      <td><b>v1.0.2</b><br><span class="meta">2026-12-13</span></td>
+      <td>准星改回静态（去掉了呼吸动画与中心点，几何与原版一致，不再抖）；受伤 / 进食 / 打嗝三组音效重做——受伤按流云材质包「亮脆一下 + 干净尾巴」重写，进食改成 9 记不规则脆裂，打嗝加长到 0.45s 并补收尾小嗝。</td>
+    </tr>
+    <tr>
+      <td><b>v1.0.1</b><br><span class="meta">2026-12-13</span></td>
         <td>重锤重做：不再自定义造型，改在原版像素上重上色——迎光面按 (x−y) 梯度提亮 22%、外缘压暗 55% 做硬描边、锤面金铆钉 + 柄上两圈金箍 + 金色柄尾。前一版手绘方形尖刺锤作废。</td>
       </tr>
       <tr>
