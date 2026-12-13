@@ -128,6 +128,58 @@
     </div>
   </section>
 
+  <section id="diff">
+    <h2>版本对比</h2>
+    <table>
+      <tr><th>项目</th><th>原版 1.21.11</th><th>流云材质包</th><th>布吉岛PVP</th></tr>
+      <tr><td>游戏版本 / 包格式</td><td>1.21.11 / 75</td><td>1.20.1 / 15</td><td>1.21.11 / 75</td></tr>
+      <tr><td>覆盖贴图</td><td>—</td><td>1210 张</td><td>2984 张</td></tr>
+      <tr><td>音效</td><td>原版</td><td>130 个</td><td>37 个（全程序合成）</td></tr>
+      <tr><td>字体</td><td>原版</td><td>227 个文件</td><td>未改</td></tr>
+      <tr><td>短剑</td><td>原版长款</td><td>短剑，15 帧慢扫</td><td>短剑，8 帧快扫 + 铜剑</td></tr>
+      <tr><td>火焰</td><td>高火</td><td>已改</td><td>32 帧锯齿低火</td></tr>
+      <tr><td>准星</td><td>静态十字</td><td>未改</td><td>十字 + 中心点，4 帧呼吸，蓝攻击指示器</td></tr>
+      <tr><td>金苹果</td><td>原版</td><td>已改</td><td>重绘，球面光照 + 4 帧高光</td></tr>
+      <tr><td>长矛（1.21.11 新增）</td><td>原版</td><td>无此物品</td><td>7 材质 ×2 张</td></tr>
+      <tr><td>血条心</td><td>普通心</td><td>未改</td><td>极限心 22 张</td></tr>
+      <tr><td>鱼线 / 选中框</td><td>白色</td><td>白色</td><td>#009CFF，着色器强制</td></tr>
+      <tr><td>天空</td><td>原版</td><td>OptiFine 自定义天空</td><td>未改</td></tr>
+    </table>
+    <p class="meta">流云材质包一列取自 pvp bjd.zip 的实际内容清点（1210 png / 130 ogg / 227 字体文件，无准星、无着色器、无血条心）。</p>
+  </section>
+
+  <section id="log">
+    <h2>更新日志</h2>
+    <table>
+      <tr><th>版本</th><th>内容</th></tr>
+      <tr>
+        <td><b>v1.0.0</b><br><span class="meta">2026-12-13</span></td>
+        <td>首个公开版：短剑换成流云材质包造型并二次修改（7 材质，含铜剑）、准星重做（十字+点+蓝色攻击指示器）、音效扩到 37 个（打击五组 / 受伤 / 落地 / 进食 / 打嗝 / 弓 / 弩）、GitHub Pages 下载页上线。</td>
+      </tr>
+      <tr>
+        <td>0.5<br><span class="meta">内部构建</span></td>
+        <td>补音效体系：24 个打击音首版，后加受伤、进食、落地、弓弩；修掉起手淡入吃掉瞬态的问题（峰值从 -6dB 回到 -3dB）。</td>
+      </tr>
+      <tr>
+        <td>0.4<br><span class="meta">内部构建</span></td>
+        <td>武器与血条：金苹果重绘、长矛 7 材质、极限心 22 张、蓝色鱼线着色器。重锤一度改成手绘尖刺造型，因不满效果回退为批处理版。</td>
+      </tr>
+      <tr>
+        <td>0.3<br><span class="meta">内部构建</span></td>
+        <td>观感对齐流云材质包：方块 6 色 / 物品 8 色 / GUI 8 色 / 实体 6 色 / 粒子 4 色；加饱和、提对比、物品 1px 内侧描边、粒子放大 2 倍。</td>
+      </tr>
+      <tr>
+        <td>0.2<br><span class="meta">内部构建</span></td>
+        <td>从「只做 PVP 专项」扩到全量：2963 张量化 + 212 张灰度遮罩保留原版（运行时染色的粒子不能量化）。</td>
+      </tr>
+      <tr>
+        <td>0.1<br><span class="meta">内部构建</span></td>
+        <td>初版轻量动态包：短剑截短 + 流光、32 帧低火、呼吸准星、清水、去南瓜模糊。</td>
+      </tr>
+    </table>
+    <p class="meta">0.x 为发布前的内部构建记录，Releases 只发 1.0.0 起的正式版本。</p>
+  </section>
+
   <section>
     <h2>出处与致谢</h2>
     <div class="card">
