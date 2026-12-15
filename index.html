@@ -114,7 +114,7 @@
 
   <section>
     <h2>截图</h2>
-    <figure><img src="img/shield.png" alt="盾牌"><figcaption>盾牌：左二为无花纹（正面深板岩 + 蓝色徽记），左三为带旗帜图案的底图（正面留近白供染色）</figcaption></figure>
+    <figure><img src="img/shield.png" alt="盾牌"><figcaption>盾牌（每组左为原版、右为本包）：第二组是无花纹版（深板岩正面 + 蓝色徽记），第四组是带旗帜图案的底图（正面留近白，供染料着色）；空槽虚影图标同配色</figcaption></figure>
     <figure><img src="img/totem_bow.png" alt="不死图腾与弓"><figcaption>不死图腾 9 帧（绿光晕）与弓 / 三张拉弓帧，以流云为底微调</figcaption></figure>
     <figure><img src="img/sword.png" alt="短剑"><figcaption>短剑 7 材质：第一行为成品首帧，第二行为流光扫过的帧</figcaption></figure>
     <figure><img src="img/crosshair.png" alt="准星"><figcaption>静态准星（几何同原版），以及攻击指示器的底槽 / 蓝色进度 / 充满括号</figcaption></figure>
@@ -157,7 +157,7 @@
       <tr><td>弓 / 拉弓</td><td>原版四张</td><td>四张（红/黄/绿箭）</td><td>取其底稿，仅微调色感</td></tr>
       <tr><td>金苹果</td><td>原版</td><td>已改</td><td>重绘，球面光照 + 4 帧高光</td></tr>
       <tr><td>长矛（1.21.11 新增）</td><td>原版</td><td>无此物品</td><td>7 材质 ×2 张</td></tr>
-      <tr><td>盾牌</td><td>木面 + 灰铁边</td><td>未改（无盾牌贴图）</td><td>正面深板岩 + 蓝徽记，冷钢边，背面深胡桃</td></tr>
+      <tr><td>盾牌</td><td>木面 + 灰铁边</td><td>未改（无盾牌贴图）</td><td>正面深板岩 + 蓝徽记，冷钢边，背面深胡桃，槽位虚影同配色</td></tr>
       <tr><td>血条心</td><td>普通心</td><td>未改</td><td>极限心 22 张</td></tr>
       <tr><td>鱼线 / 选中框</td><td>白色</td><td>白色</td><td>#009CFF，着色器强制</td></tr>
       <tr><td>天空</td><td>原版</td><td>OptiFine 自定义天空</td><td>未改</td></tr>
@@ -170,6 +170,10 @@
     <table>
       <tr><th>版本</th><th>内容</th></tr>
       <tr>
+        <td><b>v1.0.7</b><br><span class="meta">2026-12-15</span></td>
+      <td>盾牌收尾：空槽虚影图标 <code>gui/sprites/container/slot/shield.png</code> 也照新盾面重画。轮廓沿用原版盾形（不改变 GUI 对齐），线色换冷钢，内部叠一层 24% 深板岩底，中心 2×2 蓝点，与手持盾同一套配色。</td>
+    </tr>
+    <tr>
         <td><b>v1.0.6</b><br><span class="meta">2026-12-13</span></td>
       <td>盾牌贴图重绘。1.21.11 里盾牌没有物品图标，手持与物品栏都由 <code>entity/shield_base.png</code>（带旗帜图案时）与 <code>shield_base_nopattern.png</code> 渲染，所以照原版 UV 逐像素重画：正面 10×20 换成深板岩色带中缝与木纹钉点，中心一枚 #009CFF 蓝色徽记；铁边压成冷钢三层；背面保留深胡桃木。带图案那张正面留近白，旗帜染料才能正常着色。</td>
     </tr>
