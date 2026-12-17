@@ -116,6 +116,7 @@
     <h2>截图</h2>
     <figure><img src="img/shield.png" alt="盾牌"><figcaption>盾牌（每组左为原版、右为本包）：第二组是无花纹版（深板岩正面 + 蓝色徽记），第四组是带旗帜图案的底图（正面留近白，供染料着色）；空槽虚影图标同配色</figcaption></figure>
     <figure><img src="img/totem_bow.png" alt="不死图腾与弓"><figcaption>不死图腾 9 帧（绿光晕）与弓 / 三张拉弓帧，以流云为底微调</figcaption></figure>
+    <figure><img src="img/spear.png" alt="长矛"><figcaption>长矛：前两列为物品栏图，后两列为手持图；手持图水平镜像后矛头左上、握柄右下，对齐原版模型朝向</figcaption></figure>
     <figure><img src="img/sword.png" alt="短剑"><figcaption>短剑 7 材质：第一行为成品首帧，第二行为流光扫过的帧</figcaption></figure>
     <figure><img src="img/crosshair.png" alt="准星"><figcaption>静态准星（几何同原版），以及攻击指示器的底槽 / 蓝色进度 / 充满括号</figcaption></figure>
     <figure><img src="img/style.png" alt="观感对比"><figcaption>物品与方块：原版 / 本包 / 参考包 三栏对照</figcaption></figure>
@@ -156,7 +157,7 @@
       <tr><td>不死图腾</td><td>静态贴图</td><td>9 帧动画（绿光晕）</td><td>取其底稿，仅 +7% 对比 / +6% 饱和</td></tr>
       <tr><td>弓 / 拉弓</td><td>原版四张</td><td>四张（红/黄/绿箭）</td><td>取其底稿，仅微调色感</td></tr>
       <tr><td>金苹果</td><td>原版</td><td>已改</td><td>重绘，球面光照 + 4 帧高光</td></tr>
-      <tr><td>长矛（1.21.11 新增）</td><td>原版</td><td>无此物品</td><td>7 材质 ×2 张</td></tr>
+      <tr><td>长矛（1.21.11 新增）</td><td>原版</td><td>无此物品</td><td>7 材质 ×2 张，手持图水平镜像对齐模型朝向</td></tr>
       <tr><td>盾牌</td><td>木面 + 灰铁边</td><td>未改（无盾牌贴图）</td><td>正面深板岩 + 蓝徽记，冷钢边，背面深胡桃，槽位虚影同配色</td></tr>
       <tr><td>血条心</td><td>普通心</td><td>未改</td><td>极限心 22 张</td></tr>
       <tr><td>鱼线 / 选中框</td><td>白色</td><td>白色</td><td>#009CFF，着色器强制</td></tr>
@@ -170,6 +171,10 @@
     <table>
       <tr><th>版本</th><th>内容</th></tr>
       <tr>
+        <td><b>v1.0.8</b><br><span class="meta">2026-12-17</span></td>
+      <td>修长矛手持贴图方向。物品栏与手持在原版是两套贴图：手持模型 <code>spear_in_hand</code> 的显示旋转期望矛头朝左上、握柄朝右下，之前手持图直接照搬了物品栏的朝向（矛头右上），导致第一人称里长矛横着，点左键攻击动画转过来才竖直。现在手持那张按原版方向做了水平镜像，七材质同步修正。</td>
+    </tr>
+    <tr>
         <td><b>v1.0.7</b><br><span class="meta">2026-12-15</span></td>
       <td>盾牌收尾：空槽虚影图标 <code>gui/sprites/container/slot/shield.png</code> 也照新盾面重画。轮廓沿用原版盾形（不改变 GUI 对齐），线色换冷钢，内部叠一层 24% 深板岩底，中心 2×2 蓝点，与手持盾同一套配色。</td>
     </tr>
